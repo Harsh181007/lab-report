@@ -1,0 +1,17 @@
+{
+  "hemoglobin": {
+    "normal_range": "13.5-17.5 g/dL (male), 12-15.5 g/dL (female)",
+    "low": "May indicate anemia or iron deficiency",
+    "high": "May indicate dehydration or other conditions"
+  },
+  "cholesterol": {
+    "normal_range": "<200 mg/dL",
+    "high": "Increases risk of heart disease",
+    "low": "Generally not harmful but may indicate other issues"
+  },
+  "wbc": {
+    "normal_range": "4000-11000 cells/mcL",
+    "high": "May indicate infection",
+    "low": "May indicate immune system issue"
+  }
+}

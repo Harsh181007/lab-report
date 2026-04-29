@@ -1,0 +1,31 @@
+[
+{
+  "name": "Inline Mess",
+  "text": "Hb 12.5 WBC 8000 Platelets 2.3 lakh MCV 90",
+  "expected_present": ["hemoglobin", "wbc", "platelets", "mcv"]
+},
+
+{
+  "name": "Multi Report",
+  "text": "Hemoglobin: 9.5 WBC: 12000 Bilirubin: 2.1 Cholesterol: 220",
+  "expected_present": ["hemoglobin", "wbc", "bilirubin", "cholesterol"]
+},
+
+{
+  "name": "Broken OCR",
+  "text": "Hemo globin 13.2 W B C 9000 Plate let 2.1 lakh",
+  "expected_present": ["hemoglobin", "wbc", "platelets"]
+},
+
+{
+  "name": "Noise + Report",
+  "text": "Patient is stable. Hemoglobin is 11.2. Doctor suggests follow up. WBC count 8500.",
+  "expected_present": ["hemoglobin", "wbc"]
+},
+
+{
+  "name": "Unknown Params",
+  "text": "Vitamin D: 18 Calcium: 8.2 TSH: 6.5",
+  "expected_present": ["vitamin", "calcium", "tsh"]
+}
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "name": "OCR Noise",
+    "text": "Patlent Neme: R0han Sharm4\nHb.............13.2 g/dL\nW8C Count: 8OOO /uL",
+    "expected_present": ["hemoglobin", "wbc"]
+  },
+  {
+    "name": "Hospital Format",
+    "text": "Hemoglobin 11.8 g/dL\nTotal WBC 9800 cells/mm3\nPlatelet Count = 180000",
+    "expected_present": ["hemoglobin", "wbc", "platelets"]
+  },
+  {
+    "name": "Table Format",
+    "text": "Hb 10.5\nWBC 12000\nPlatelets 140000",
+    "expected_present": ["hemoglobin", "wbc", "platelets"]
+  },
+  {
+    "name": "New Parameters",
+    "text": "Vitamin D: 18\nCalcium: 8.2\nTSH: 6.5",
+    "expected_present": ["vitamin", "calcium", "tsh"]
+  },
+  {
+    "name": "Messy Inline",
+    "text": "Hb 12.5 WBC 8000 Platelets 2.3 lakh",
+    "expected_present": ["hemoglobin", "wbc", "platelets"]
+  }
+]
